@@ -1,0 +1,7 @@
+Regla;Antes;Despues;Afectados;% afectados
+Registros iniciales;53813;53813;0;0.0
+Duplicados;53813;53813;0;0.0
+Filtro de inclusión;53813;41858;11955;22.22
+Inconsistencias (edad y fechas);41858;41316;542;1.29
+Atípicos IQR;41316;41201;115;0.28
+Exclusión año 2020 y código 5;41201;40578;623;1.51
